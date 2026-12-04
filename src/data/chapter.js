@@ -12,7 +12,7 @@ export const chapter = {
   location: 'Orlando, FL',
   motto: 'ΗΓΕΜΟΝΕΣ ΕΝ ΑΝΘΡΩΠΟΙΣ ΕΙΝΑΙ',
   mottoTranslation: 'Leaders Among Men',
-  nationalWebsite: 'https://www.lambdaphiepsilon.com',
+  nationalWebsite: 'https://lambdaphiepsilon.org/',
   // Group photo used as the About page header background. To replace it, swap
   // public/group-photo.jpg (resize to ~2000px wide first so the page loads fast).
   // If the new photo crops badly, adjust `background-position` in About.css.
@@ -59,6 +59,6 @@ export const recruitment = {
 // Social links shown in the footer and on the Recruitment page.
 // Leave a url as '' to hide that link.
 export const socials = [
-  { label: 'Instagram', url: '' },
+  { label: 'Instagram', url: 'https://www.instagram.com/ucf.lphie/' },
   { label: 'Email', url: '' },
 ];

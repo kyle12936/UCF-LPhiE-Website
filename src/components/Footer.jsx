@@ -26,7 +26,8 @@ export default function Footer() {
         </nav>
       </div>
       <div className="container footer-copy">
-        © {new Date().getFullYear()} {chapter.fraternityName}, {chapter.school}
+        <span>© {new Date().getFullYear()} {chapter.fraternityName}, {chapter.school}</span>
+        <span>Created by Kyle Miranda</span>
       </div>
     </footer>
   );

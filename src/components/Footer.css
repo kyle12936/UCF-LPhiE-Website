@@ -46,4 +46,8 @@
   border-top: 1px solid #2b2b2b;
   font-size: 0.8rem;
   color: var(--gray-500);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 24px;
 }
