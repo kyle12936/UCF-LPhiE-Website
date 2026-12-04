@@ -46,6 +46,11 @@ img {
   display: block;
 }
 
+/* Keep the `hidden` attribute working even on elements styled above. */
+[hidden] {
+  display: none !important;
+}
+
 a {
   color: var(--blue);
 }

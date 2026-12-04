@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
 import roster from '../data/roster.json';
 import {
@@ -32,7 +32,17 @@ function ClassPageContent({ pledgeClass }) {
 
   // The class group photo (public/photos/<slug>/class.jpg) fills the header
   // once it loads; classes without one keep the plain blue header.
+  // It's loaded off-screen first so a missing file never shows a broken image.
+  const photoSrc = classPhotoPath(className);
   const [hasClassPhoto, setHasClassPhoto] = useState(false);
+  useEffect(() => {
+    const img = new Image();
+    img.onload = () => setHasClassPhoto(true);
+    img.src = photoSrc;
+    return () => {
+      img.onload = null;
+    };
+  }, [photoSrc]);
 
   // Previous/next class links (roster.json is oldest → newest).
   const index = roster.indexOf(pledgeClass);
@@ -42,14 +52,7 @@ function ClassPageContent({ pledgeClass }) {
   return (
     <>
       <header className={hasClassPhoto ? 'page-header class-header-photo' : 'page-header'}>
-        <img
-          className="class-header-img"
-          src={classPhotoPath(className)}
-          alt=""
-          hidden={!hasClassPhoto}
-          onLoad={() => setHasClassPhoto(true)}
-          onError={() => setHasClassPhoto(false)}
-        />
+        {hasClassPhoto && <img className="class-header-img" src={photoSrc} alt="" />}
         <div className="container">
           <Link to="/roster" className="class-back">
             ← All Classes
