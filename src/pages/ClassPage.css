@@ -11,6 +11,48 @@
   text-decoration: underline;
 }
 
+/* Class header with the class group photo behind it
+   (when public/photos/<slug>/class.jpg exists). */
+.class-header-photo {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: clamp(360px, 55vh, 560px);
+  background: var(--blue-dark);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+}
+
+.class-header-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* Keep faces in frame (they sit in the upper half of most group photos). */
+  object-position: center 30%;
+}
+
+.class-header-photo > .container {
+  position: relative; /* sit above the photo and overlay */
+  z-index: 2;
+  width: 100%;
+}
+
+/* Dark blue overlay so the white text is readable over the photo. */
+.class-header-photo::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(10, 20, 55, 0.78) 0%,
+    rgba(10, 20, 55, 0.55) 60%,
+    rgba(10, 20, 55, 0.4) 100%
+  );
+}
+
 .page-header .class-page-greek {
   font-family: var(--font-display);
   font-size: clamp(3.5rem, 10vw, 5.5rem);
@@ -31,6 +73,38 @@
 .class-page-body {
   padding-top: 40px;
   padding-bottom: 64px;
+}
+
+/* New Member Educator card, centered above the brothers. */
+.nme-section {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.nme-card {
+  width: 100%;
+  max-width: 260px;
+  text-align: center;
+}
+
+.nme-card .brother-info {
+  border-top-color: var(--accent);
+}
+
+.nme-label {
+  margin: 0 0 6px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.nme-card .brother-name {
+  margin: 0;
 }
 
 .class-pager {

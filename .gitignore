@@ -8,5 +8,5 @@ dist/
 *.xlsx
 *.csv
 
-# Full-size source photo (unused; the site uses public/group-photo.jpg)
-/image.png
+# Full-size original photos. The site uses the resized copies in public/photos/.
+/photo-originals/

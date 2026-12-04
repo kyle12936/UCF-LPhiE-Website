@@ -41,14 +41,27 @@ Open `src/data/roster.json` and **add a new object at the end** of the array (th
 - **Never put phone numbers, birthdays, or other private info in this file.** Everything in it is public.
 - The class automatically gets its own page at `/#/roster/<class-name>` (e.g. `/#/roster/charter-beta`) and a tile on the Roster page. No code changes needed.
 
-### Add or update brother photos
-Drop each photo into `public/photos/`, **named by line number**: `public/photos/77.jpg` is brother #77.
+### Add or update photos
+Photos are organized in **one folder per class** inside `public/photos/`. The folder is named after the class's URL slug (lowercase, spaces become dashes: `kappa`, `charter-beta`, `alpha-beta`):
 
-- Any size works; photos are cropped to a 4:5 portrait automatically (centered, top-aligned). Roughly 800×1000 px is plenty. Larger files slow the site down.
-- Until a photo exists, the card shows the brother's initials.
-- To use a different filename or format (e.g. `.png`), add a `"photo"` field to that brother in `roster.json`:
+```
+public/photos/kappa/
+├── class.jpg   # class group photo, shown behind the class page header
+├── nme.jpg     # the class's New Member Educator (NME), shown above the brothers
+├── 60.jpg      # brother #60 (named by line number)
+├── 61.jpg
+└── ...
+```
+
+- Just drop the files in. No changes to `roster.json` are needed; the site finds them by name.
+- Brother and NME photos are cropped to a 4:5 portrait (centered, top-aligned). Roughly 800×1000 px is plenty.
+- Resize class group photos to about 2000px wide. If faces get cropped, adjust `object-position` in `.class-header-img` in `src/pages/ClassPage.css`.
+- Until a photo exists, brothers and the NME show their initials, and the class header stays plain blue.
+- Keep full-size originals in `photo-originals/` (same per-class layout). That folder is git-ignored so big files stay off GitHub.
+- To show the NME's line number on their card, add `"nmeLineNumber": 51` to the class in `roster.json`. If the NME is from another chapter, also add `"nmeChapter": "FSU"` and the badge reads "#51 (FSU)".
+- To use a different filename or format (e.g. `.png`) for a brother, add a `"photo"` field to them in `roster.json`:
   ```json
-  { "lineNumber": 77, "lineName": "...", "firstName": "...", "lastName": "...", "famline": "...", "photo": "photos/donny.png" }
+  { "lineNumber": 77, "lineName": "...", "firstName": "...", "lastName": "...", "famline": "...", "photo": "photos/xi/donny.png" }
   ```
 
 ### Edit About page or Recruitment page text
@@ -85,7 +98,7 @@ Swap `public/crest.png` or `public/wordmark.png` with a new file of the same nam
 ├── vite.config.js             # build config
 ├── package.json               # dependencies + npm scripts
 ├── public/                    # static files served as-is (crest.png, wordmark.png)
-│   └── photos/                #   brother photos, named <lineNumber>.jpg
+│   └── photos/<class>/        #   per class: class.jpg, nme.jpg, <lineNumber>.jpg
 ├── .github/workflows/deploy.yml  # auto-deploys to GitHub Pages
 └── src/
     ├── main.jsx               # entry point: mounts <App/> inside a HashRouter

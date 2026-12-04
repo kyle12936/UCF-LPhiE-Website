@@ -27,7 +27,7 @@ export default function ClassSection({ pledgeClass }) {
       </div>
       <div className="brother-grid">
         {brothers.map((b) => (
-          <BrotherCard key={b.lineNumber} brother={b} />
+          <BrotherCard key={b.lineNumber} brother={b} className={className} />
         ))}
       </div>
     </section>

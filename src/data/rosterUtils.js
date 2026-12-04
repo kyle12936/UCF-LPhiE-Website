@@ -29,10 +29,31 @@ export function getClassBySlug(slug) {
   return roster.find((c) => classSlug(c.className) === slug);
 }
 
-// Photo path for a brother. By default photos are found by line number:
-//   public/photos/77.jpg  ->  brother #77
-// A brother can override this with a "photo" field in roster.json,
-// e.g. "photo": "photos/donny-nguyen.png".
-export function photoPath(brother) {
-  return brother.photo || `photos/${brother.lineNumber}.jpg`;
+// Photos live in one folder per class, named by the class's URL slug:
+//   public/photos/kappa/class.jpg  ->  group photo behind the class page header
+//   public/photos/kappa/nme.jpg    ->  the class's New Member Educator
+//   public/photos/kappa/60.jpg     ->  brother #60
+// Any photo that doesn't exist yet is simply skipped (or shows initials).
+export function classPhotoFolder(className) {
+  return `photos/${classSlug(className)}`;
+}
+
+export function classPhotoPath(className) {
+  return `${classPhotoFolder(className)}/class.jpg`;
+}
+
+export function nmePhotoPath(className) {
+  return `${classPhotoFolder(className)}/nme.jpg`;
+}
+
+// A brother can override the default with a "photo" field in roster.json,
+// e.g. "photo": "photos/kappa/donny-nguyen.png".
+export function photoPath(brother, className) {
+  return brother.photo || `${classPhotoFolder(className)}/${brother.lineNumber}.jpg`;
+}
+
+// Splits "Felipe Min aka Guerrilla Grip" into { name: 'Felipe Min', aka: 'Guerrilla Grip' }.
+export function splitNme(nme) {
+  const [name, ...rest] = nme.split(/\s+aka\s+/i);
+  return { name: name.trim(), aka: rest.join(' aka ').trim() };
 }

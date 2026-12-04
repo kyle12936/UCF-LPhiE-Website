@@ -7,7 +7,7 @@
   display: block;
   width: 100%;
   max-width: 480px;
-  margin: 0 auto 48px;
+  margin: 0 auto 20px;
   padding: 12px 18px;
   font: inherit;
   border: 2px solid var(--gray-200);
@@ -18,6 +18,38 @@
 
 .roster-search:focus {
   border-color: var(--blue);
+}
+
+/* "Classes / All Brothers" switch under the search box. */
+.roster-view-toggle {
+  display: flex;
+  width: fit-content;
+  margin: 0 auto 40px;
+  padding: 4px;
+  background: var(--gray-200);
+  border-radius: 999px;
+}
+
+.roster-view-toggle button {
+  padding: 8px 20px;
+  font: inherit;
+  font-weight: 600;
+  color: var(--gray-700);
+  background: transparent;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.roster-view-toggle button:hover {
+  color: var(--blue-dark);
+}
+
+.roster-view-toggle button[aria-pressed='true'] {
+  background: var(--white);
+  color: var(--blue-dark);
+  box-shadow: var(--shadow);
 }
 
 .roster-empty {
