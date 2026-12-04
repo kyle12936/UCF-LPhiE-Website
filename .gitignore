@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# The roster spreadsheet holds private info (phone numbers, birthdays).
+# Never commit it. Only the public fields belong in src/data/roster.json.
+*.xlsx
+*.csv
+
+# Full-size source photo (unused; the site uses public/group-photo.jpg)
+/image.png

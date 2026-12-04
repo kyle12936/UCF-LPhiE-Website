@@ -1,0 +1,41 @@
+.class-back {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.class-back:hover {
+  color: var(--white);
+  text-decoration: underline;
+}
+
+.page-header .class-page-greek {
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, 10vw, 5.5rem);
+  font-weight: 700;
+  line-height: 1;
+  margin: 4px auto;
+  opacity: 1;
+}
+
+.page-header .class-page-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 20px;
+  max-width: none;
+}
+
+.class-page-body {
+  padding-top: 40px;
+  padding-bottom: 64px;
+}
+
+.class-pager {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 48px;
+}

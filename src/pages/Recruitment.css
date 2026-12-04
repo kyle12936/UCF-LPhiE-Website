@@ -1,0 +1,64 @@
+.recruit-heading {
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  color: var(--blue-dark);
+}
+
+.recruit-empty {
+  padding: 40px 24px;
+  text-align: center;
+  border: 2px dashed var(--gray-200);
+  border-radius: var(--radius);
+  color: var(--gray-500);
+}
+
+.recruit-empty p {
+  margin: 0;
+}
+
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.event-card {
+  padding: 20px;
+  border: 1px solid var(--gray-200);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.event-card h3 {
+  font-family: var(--font-body);
+  font-size: 1.15rem;
+  margin-bottom: 6px;
+}
+
+.event-when {
+  margin: 0;
+  font-weight: 600;
+  color: var(--blue);
+}
+
+.event-where {
+  margin: 4px 0 0;
+  color: var(--gray-500);
+}
+
+.recruit-contact {
+  text-align: center;
+  max-width: 640px;
+}
+
+.recruit-contact p {
+  color: var(--gray-700);
+}
+
+.recruit-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+}

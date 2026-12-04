@@ -1,0 +1,55 @@
+.class-section {
+  margin-bottom: 56px;
+}
+
+.class-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 24px;
+  padding-bottom: 12px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--blue);
+}
+
+.class-header h2 {
+  font-size: 1.6rem;
+  margin: 0;
+  color: var(--blue-dark);
+}
+
+.class-header h2 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.class-header h2 a:hover {
+  color: var(--blue);
+  text-decoration: underline;
+}
+
+.class-greek {
+  margin-right: 12px;
+  color: var(--blue);
+}
+
+.class-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--gray-500);
+}
+
+.class-meta span:first-child {
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.brother-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}

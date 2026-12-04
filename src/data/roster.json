@@ -1,0 +1,730 @@
+[
+  {
+    "className": "Charter",
+    "season": "Fall 2010",
+    "nme": "John Nguyen aka Schitara",
+    "brothers": [
+      {
+        "lineNumber": 2,
+        "lineName": "Happy Feet",
+        "firstName": "Joshua",
+        "lastName": "Chan",
+        "famline": ""
+      },
+      {
+        "lineNumber": 3,
+        "lineName": "Butterfly",
+        "firstName": "Steven",
+        "lastName": "Chang",
+        "famline": ""
+      },
+      {
+        "lineNumber": 4,
+        "lineName": "Beaver Fever",
+        "firstName": "Maximilian",
+        "lastName": "Cheung",
+        "famline": ""
+      },
+      {
+        "lineNumber": 5,
+        "lineName": "Good Fellas",
+        "firstName": "Michael",
+        "lastName": "D'Angelo",
+        "famline": ""
+      },
+      {
+        "lineNumber": 6,
+        "lineName": "duh Vinci",
+        "firstName": "Long",
+        "lastName": "Dau",
+        "famline": ""
+      },
+      {
+        "lineNumber": 7,
+        "lineName": "humPty dumPty",
+        "firstName": "Sungyou",
+        "lastName": "Kim",
+        "famline": ""
+      },
+      {
+        "lineNumber": 8,
+        "lineName": "50 dong",
+        "firstName": "Young Jae",
+        "lastName": "Kim",
+        "famline": ""
+      },
+      {
+        "lineNumber": 9,
+        "lineName": "OMGWTFBBQFTW",
+        "firstName": "Adrian",
+        "lastName": "Manalo",
+        "famline": ""
+      },
+      {
+        "lineNumber": 10,
+        "lineName": "CRANK!",
+        "firstName": "Timothy",
+        "lastName": "Marionneaux",
+        "famline": ""
+      },
+      {
+        "lineNumber": 11,
+        "lineName": "Dr. Zaius",
+        "firstName": "David",
+        "lastName": "Wong",
+        "famline": ""
+      }
+    ]
+  },
+  {
+    "className": "Alpha",
+    "season": "Fall 2011",
+    "nme": "Young Jae Kim aka 50 dong",
+    "brothers": [
+      {
+        "lineNumber": 12,
+        "lineName": "Rerun",
+        "firstName": "Van",
+        "lastName": "Dao",
+        "famline": ""
+      },
+      {
+        "lineNumber": 13,
+        "lineName": "SPAM",
+        "firstName": "Tae",
+        "lastName": "Kang",
+        "famline": ""
+      },
+      {
+        "lineNumber": 14,
+        "lineName": "The Pretender",
+        "firstName": "Kyosik",
+        "lastName": "Kim",
+        "famline": ""
+      },
+      {
+        "lineNumber": 15,
+        "lineName": "Kream",
+        "firstName": "Young Long",
+        "lastName": "Kim",
+        "famline": ""
+      },
+      {
+        "lineNumber": 16,
+        "lineName": "FriskyMeLt",
+        "firstName": "Hieu",
+        "lastName": "Le",
+        "famline": ""
+      },
+      {
+        "lineNumber": 17,
+        "lineName": "Dick Jagger",
+        "firstName": "Kevin",
+        "lastName": "Leung",
+        "famline": ""
+      },
+      {
+        "lineNumber": 18,
+        "lineName": "Chuckles",
+        "firstName": "Kenny",
+        "lastName": "Ly",
+        "famline": ""
+      },
+      {
+        "lineNumber": 19,
+        "lineName": "Tokyo Stiff",
+        "firstName": "Kristopher",
+        "lastName": "Miyakusu",
+        "famline": ""
+      },
+      {
+        "lineNumber": 20,
+        "lineName": "tiP-toP",
+        "firstName": "Phat",
+        "lastName": "Nguyen",
+        "famline": ""
+      },
+      {
+        "lineNumber": 21,
+        "lineName": "Shift",
+        "firstName": "Samuel",
+        "lastName": "Pan",
+        "famline": ""
+      },
+      {
+        "lineNumber": 22,
+        "lineName": "Stim Pack",
+        "firstName": "Alexander",
+        "lastName": "Yu",
+        "famline": ""
+      }
+    ]
+  },
+  {
+    "className": "Charter Beta",
+    "season": "Spring 2021",
+    "nme": "Benjamin Miller aka Last of the Mohicans",
+    "brothers": [
+      {
+        "lineNumber": 23,
+        "lineName": "Notorious MSG",
+        "firstName": "Anthony",
+        "lastName": "Truong",
+        "famline": "Viet Nguyen"
+      },
+      {
+        "lineNumber": 24,
+        "lineName": "Kodak Yak",
+        "firstName": "Marvin",
+        "lastName": "Fung",
+        "famline": "Badussy"
+      },
+      {
+        "lineNumber": 25,
+        "lineName": "DOS ESCkeys",
+        "firstName": "Daniel",
+        "lastName": "Rodriguez",
+        "famline": "KT"
+      },
+      {
+        "lineNumber": 26,
+        "lineName": "LaYelo Balls",
+        "firstName": "Steven",
+        "lastName": "Lin",
+        "famline": "Long Dau"
+      },
+      {
+        "lineNumber": 27,
+        "lineName": "Kim's Inconvenience",
+        "firstName": "Joe",
+        "lastName": "Kim",
+        "famline": "Big Appa"
+      },
+      {
+        "lineNumber": 28,
+        "lineName": "Kimbo TWICE",
+        "firstName": "Dajour",
+        "lastName": "Harris",
+        "famline": "Quality"
+      },
+      {
+        "lineNumber": 29,
+        "lineName": "Soy Groot",
+        "firstName": "Kenny",
+        "lastName": "Yep",
+        "famline": "YJ Kim"
+      }
+    ]
+  },
+  {
+    "className": "Gamma",
+    "season": "Fall 2021",
+    "nme": "Kenneth Yep aka Soy Groot",
+    "brothers": [
+      {
+        "lineNumber": 30,
+        "lineName": "Fortune kOO-chi",
+        "firstName": "Hieu",
+        "lastName": "Nguyen",
+        "famline": "Long Dau"
+      },
+      {
+        "lineNumber": 31,
+        "lineName": "A5 Wagyun",
+        "firstName": "Richard",
+        "lastName": "Vuong",
+        "famline": "Badussy"
+      },
+      {
+        "lineNumber": 32,
+        "lineName": "Supa Asth Bros",
+        "firstName": "Tony",
+        "lastName": "Nguyen",
+        "famline": "KT"
+      },
+      {
+        "lineNumber": 33,
+        "lineName": "M.I.A. Khalifa",
+        "firstName": "John",
+        "lastName": "Paek",
+        "famline": "Big Appa"
+      },
+      {
+        "lineNumber": 34,
+        "lineName": "SmAShMouF",
+        "firstName": "Derick",
+        "lastName": "Nguyen",
+        "famline": "Viet Nguyen"
+      },
+      {
+        "lineNumber": 35,
+        "lineName": "Da spiDUMAn",
+        "firstName": "Christopher",
+        "lastName": "Nguyen",
+        "famline": "Phat Nguyen"
+      },
+      {
+        "lineNumber": 36,
+        "lineName": "XXXTentickles",
+        "firstName": "Alex",
+        "lastName": "Nguyen",
+        "famline": "Quality"
+      }
+    ]
+  },
+  {
+    "className": "Delta",
+    "season": "Spring 2022",
+    "nme": "Steven Lin aka Layelo Balls",
+    "brothers": [
+      {
+        "lineNumber": 37,
+        "lineName": "COMaKAKzi",
+        "firstName": "Tim",
+        "lastName": "Nguyen",
+        "famline": "Long Dau"
+      },
+      {
+        "lineNumber": 38,
+        "lineName": "Wii-Captcha",
+        "firstName": "Kiyoshi",
+        "lastName": "Iwasaki",
+        "famline": "Quality"
+      },
+      {
+        "lineNumber": 39,
+        "lineName": "Lil Uzi Introvert",
+        "firstName": "Bryan",
+        "lastName": "Moy",
+        "famline": "YJ Kim"
+      }
+    ]
+  },
+  {
+    "className": "Epsilon",
+    "season": "Fall 2022",
+    "nme": "Toni Nguyen aka Notorious MSG",
+    "brothers": [
+      {
+        "lineNumber": 40,
+        "lineName": "A.S.A. Akira",
+        "firstName": "Darren",
+        "lastName": "Nguyen",
+        "famline": "Big Appa"
+      },
+      {
+        "lineNumber": 41,
+        "lineName": "g-striNGE",
+        "firstName": "Roberto",
+        "lastName": "Pacheco",
+        "famline": "KT"
+      },
+      {
+        "lineNumber": 42,
+        "lineName": "C3-PEE-OH",
+        "firstName": "Andrew",
+        "lastName": "Phan",
+        "famline": "Quality"
+      },
+      {
+        "lineNumber": 43,
+        "lineName": "CobrΛ K-Y",
+        "firstName": "Gialam",
+        "lastName": "Tran",
+        "famline": "Player's Club"
+      }
+    ]
+  },
+  {
+    "className": "Zeta",
+    "season": "Spring 2023",
+    "nme": "Christopher Nguyen aka Da spiDUMAn",
+    "brothers": [
+      {
+        "lineNumber": 44,
+        "lineName": "Spank Ocean",
+        "firstName": "Brayton",
+        "lastName": "Lopez",
+        "famline": "Badussy"
+      },
+      {
+        "lineNumber": 45,
+        "lineName": "LorD ShartQuad",
+        "firstName": "Khoi",
+        "lastName": "Vu",
+        "famline": "Viet Nguyen"
+      },
+      {
+        "lineNumber": 46,
+        "lineName": "R2-WEEB2",
+        "firstName": "Andrew",
+        "lastName": "Jiang",
+        "famline": "Quality"
+      }
+    ]
+  },
+  {
+    "className": "Eta",
+    "season": "Fall 2023",
+    "nme": "Hieu Nguyen aka Fortune kOO-chi",
+    "brothers": [
+      {
+        "lineNumber": 47,
+        "lineName": "gHAWKai",
+        "firstName": "Matthew",
+        "lastName": "Park",
+        "famline": "Long Dau"
+      },
+      {
+        "lineNumber": 48,
+        "lineName": "Ah! EgA0",
+        "firstName": "Kevin",
+        "lastName": "Nguyen",
+        "famline": "Phat Nguyen"
+      },
+      {
+        "lineNumber": 49,
+        "lineName": "Biggie Cheese",
+        "firstName": "Justin",
+        "lastName": "Chau",
+        "famline": "Alex No"
+      },
+      {
+        "lineNumber": 50,
+        "lineName": "KreaMMadoobee",
+        "firstName": "Quincy Chief",
+        "lastName": "de Leon",
+        "famline": "KT"
+      },
+      {
+        "lineNumber": 51,
+        "lineName": "ToeKyO juulS",
+        "firstName": "Kenny",
+        "lastName": "Tran",
+        "famline": "Viet Nguyen"
+      },
+      {
+        "lineNumber": 52,
+        "lineName": "Lil JZA",
+        "firstName": "Kenny",
+        "lastName": "Tran",
+        "famline": "YJ Kim"
+      }
+    ]
+  },
+  {
+    "className": "Theta",
+    "season": "Spring 2024",
+    "nme": "Derick Nguyen aka SmAShMouF",
+    "brothers": [
+      {
+        "lineNumber": 53,
+        "lineName": "BaCkShot5",
+        "firstName": "Steven",
+        "lastName": "Huynh",
+        "famline": "KT"
+      },
+      {
+        "lineNumber": 54,
+        "lineName": "TAI-TEA Whities",
+        "firstName": "Caden",
+        "lastName": "Rounds",
+        "famline": "Quality"
+      },
+      {
+        "lineNumber": 55,
+        "lineName": "SCARdey SHΛT",
+        "firstName": "Akira",
+        "lastName": "Huang",
+        "famline": "Player's Club"
+      }
+    ]
+  },
+  {
+    "className": "Iota",
+    "season": "Fall 2024",
+    "nme": "Tony Nguyen aka Supa Asth Bros",
+    "brothers": [
+      {
+        "lineNumber": 56,
+        "lineName": "ISOblanco",
+        "firstName": "Daniel",
+        "lastName": "Failma",
+        "famline": "Viet Nguyen"
+      },
+      {
+        "lineNumber": 57,
+        "lineName": "AbakaDasauRus",
+        "firstName": "Arian",
+        "lastName": "Cangas",
+        "famline": "KT"
+      },
+      {
+        "lineNumber": 58,
+        "lineName": "MyLeak Monk",
+        "firstName": "Huy",
+        "lastName": "Huynh",
+        "famline": "Big Appa"
+      },
+      {
+        "lineNumber": 59,
+        "lineName": "anTTTtifragile",
+        "firstName": "Ike",
+        "lastName": "Chinye",
+        "famline": "Young Gunz"
+      }
+    ]
+  },
+  {
+    "className": "Kappa",
+    "season": "Spring 2025",
+    "nme": "Felipe Min aka Guerrilla Grip",
+    "brothers": [
+      {
+        "lineNumber": 60,
+        "lineName": "KlAriTy",
+        "firstName": "Kyle",
+        "lastName": "Miranda",
+        "famline": "KT"
+      },
+      {
+        "lineNumber": 61,
+        "lineName": "RnBEAST",
+        "firstName": "Jackson",
+        "lastName": "Salinas",
+        "famline": "Quality"
+      },
+      {
+        "lineNumber": 62,
+        "lineName": "RA/GEBAIT",
+        "firstName": "Peter",
+        "lastName": "Deng",
+        "famline": "Player's Club"
+      },
+      {
+        "lineNumber": 63,
+        "lineName": "babY sHshArk",
+        "firstName": "Joshua",
+        "lastName": "Guo",
+        "famline": "Big Appa"
+      }
+    ]
+  },
+  {
+    "className": "Mu",
+    "season": "Fall 2025",
+    "nme": "Donovan Del Rosario aka cLitto-riZZ",
+    "brothers": [
+      {
+        "lineNumber": 64,
+        "lineName": "Golden Boy",
+        "firstName": "Huy",
+        "lastName": "Phan",
+        "famline": "Player's Club"
+      },
+      {
+        "lineNumber": 65,
+        "lineName": "SP1IT t0ne!",
+        "firstName": "Adrian",
+        "lastName": "Cangas",
+        "famline": "Phat Nguyen"
+      },
+      {
+        "lineNumber": 66,
+        "lineName": "2-step BiBi",
+        "firstName": "Dominick",
+        "lastName": "Rapatalo",
+        "famline": "Badussy"
+      },
+      {
+        "lineNumber": 67,
+        "lineName": "dRIP&DIP",
+        "firstName": "Keron",
+        "lastName": "Alpert",
+        "famline": "Quality"
+      },
+      {
+        "lineNumber": 68,
+        "lineName": "LeVIath4n",
+        "firstName": "Ben",
+        "lastName": "Nguyen",
+        "famline": "Quality"
+      },
+      {
+        "lineNumber": 69,
+        "lineName": "2stallis",
+        "firstName": "Desmond",
+        "lastName": "Castro",
+        "famline": "Viet Nguyen"
+      },
+      {
+        "lineNumber": 70,
+        "lineName": "RUNnyD",
+        "firstName": "Hunter",
+        "lastName": "Monson",
+        "famline": "Long Dau"
+      },
+      {
+        "lineNumber": 71,
+        "lineName": "PwettyBoiPogi",
+        "firstName": "Isaack",
+        "lastName": "Barber",
+        "famline": "Long Dau"
+      },
+      {
+        "lineNumber": 72,
+        "lineName": "StuDiO gibby",
+        "firstName": "Danny",
+        "lastName": "Ha",
+        "famline": "Young Gunz"
+      },
+      {
+        "lineNumber": 73,
+        "lineName": "ExcAliBuhhr",
+        "firstName": "Eric",
+        "lastName": "Lam",
+        "famline": "KT"
+      }
+    ]
+  },
+  {
+    "className": "Nu",
+    "season": "Spring 2026",
+    "nme": "Ben Huynh aka MyLeak Monk",
+    "brothers": [
+      {
+        "lineNumber": 74,
+        "lineName": "HarDstucK",
+        "firstName": "Ryan",
+        "lastName": "Chen",
+        "famline": "KT"
+      },
+      {
+        "lineNumber": 75,
+        "lineName": "coLaMity",
+        "firstName": "Dylan",
+        "lastName": "Lopina",
+        "famline": "Long Dau"
+      },
+      {
+        "lineNumber": 76,
+        "lineName": "✶⋆.˚ ig-88bALL",
+        "firstName": "Austin",
+        "lastName": "Chow",
+        "famline": "Quality"
+      }
+    ]
+  },
+  {
+    "className": "Xi",
+    "season": "Fall 2026",
+    "nme": "Justin Chau aka Biggie Cheese",
+    "brothers": [
+      {
+        "lineNumber": 77,
+        "lineName": "ƧuCuhn0Va!",
+        "firstName": "Donny",
+        "lastName": "Nguyen",
+        "famline": "Phat Nguyen"
+      },
+      {
+        "lineNumber": 78,
+        "lineName": "DεFiant",
+        "firstName": "Neilsen",
+        "lastName": "Delos Santos",
+        "famline": "Quality"
+      },
+      {
+        "lineNumber": 79,
+        "lineName": "ParryHotter",
+        "firstName": "Ivan",
+        "lastName": "Shi",
+        "famline": "Big Appa Uji"
+      },
+      {
+        "lineNumber": 80,
+        "lineName": "FLYNN2rider",
+        "firstName": "Thomas",
+        "lastName": "Le",
+        "famline": "Cash Money AP Uji"
+      },
+      {
+        "lineNumber": 81,
+        "lineName": "MasteRPiecE",
+        "firstName": "Adam",
+        "lastName": "Dinh",
+        "famline": "Player's Club"
+      },
+      {
+        "lineNumber": 82,
+        "lineName": "MeTAno1A",
+        "firstName": "Franklin",
+        "lastName": "Chen",
+        "famline": "Quality"
+      },
+      {
+        "lineNumber": 83,
+        "lineName": "K.A.I.Z.E.N.K.I",
+        "firstName": "Anirudh",
+        "lastName": "Makwana",
+        "famline": "Bwang"
+      },
+      {
+        "lineNumber": 84,
+        "lineName": "batHALikhâ",
+        "firstName": "Rayve",
+        "lastName": "Bobias",
+        "famline": "Young Gunz"
+      },
+      {
+        "lineNumber": 85,
+        "lineName": "Flu$HeD®",
+        "firstName": "Brooklyn",
+        "lastName": "Wu",
+        "famline": "Quality"
+      },
+      {
+        "lineNumber": 86,
+        "lineName": "IncogniTTo",
+        "firstName": "Timothy",
+        "lastName": "Lagasca",
+        "famline": "Long Dau"
+      },
+      {
+        "lineNumber": 87,
+        "lineName": "AFtr-shOcK",
+        "firstName": "Victor",
+        "lastName": "Guo",
+        "famline": "Quality"
+      },
+      {
+        "lineNumber": 88,
+        "lineName": "Thr∅w₱ium",
+        "firstName": "Matthew",
+        "lastName": "Hernandez",
+        "famline": "Viet Nguyen"
+      },
+      {
+        "lineNumber": 89,
+        "lineName": "Park N Pray",
+        "firstName": "Quan",
+        "lastName": "Mai",
+        "famline": "Young Gunz"
+      },
+      {
+        "lineNumber": 90,
+        "lineName": "babY BAekho",
+        "firstName": "Jaeho",
+        "lastName": "Lee",
+        "famline": "Big Appa Uji"
+      },
+      {
+        "lineNumber": 91,
+        "lineName": "νType-BARbatos",
+        "firstName": "Joseph",
+        "lastName": "Xu",
+        "famline": "Quality"
+      }
+    ]
+  }
+]

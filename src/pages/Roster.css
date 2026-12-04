@@ -1,0 +1,98 @@
+.roster-body {
+  padding-top: 32px;
+  padding-bottom: 64px;
+}
+
+.roster-search {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto 48px;
+  padding: 12px 18px;
+  font: inherit;
+  border: 2px solid var(--gray-200);
+  border-radius: 999px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.roster-search:focus {
+  border-color: var(--blue);
+}
+
+.roster-empty {
+  text-align: center;
+  color: var(--gray-500);
+  padding: 32px 0 64px;
+}
+
+/* Grid of class tiles (one per pledge class). */
+.class-tile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.class-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 22px 20px;
+  background: var(--white);
+  border: 1px solid var(--gray-200);
+  border-left: 5px solid var(--blue);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  color: var(--black);
+  text-decoration: none;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.class-tile:hover {
+  transform: translateY(-2px);
+  border-left-color: var(--accent);
+}
+
+/* Big Greek letter(s) in the tile's corner. Classes with no letter
+   (e.g. "Charter") show the crest instead. */
+.class-tile-greek {
+  position: absolute;
+  top: 14px;
+  right: 18px;
+  font-family: var(--font-display);
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--blue);
+  opacity: 0.9;
+}
+
+.class-tile-greek img {
+  height: 48px;
+  width: auto;
+}
+
+.class-tile h2 {
+  font-size: 1.5rem;
+  margin: 0;
+  color: var(--blue-dark);
+}
+
+.class-tile-season {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.class-tile-count {
+  font-weight: 600;
+  color: var(--gray-700);
+}
+
+.class-tile-nme {
+  font-size: 0.85rem;
+  color: var(--gray-500);
+}

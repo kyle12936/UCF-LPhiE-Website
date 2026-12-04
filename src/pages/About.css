@@ -1,0 +1,275 @@
+/* Everything on the About page is centered. */
+.about-page {
+  text-align: center;
+}
+
+/* ---- Hero (group photo header) ---- */
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  /* Fill the whole screen below the 68px navbar. `svh` accounts for mobile
+     browser toolbars; the `vh` line is a fallback for older browsers. */
+  min-height: calc(100vh - 68px);
+  min-height: calc(100svh - 68px);
+  padding: 72px 0;
+  color: var(--white);
+  background-color: var(--blue-dark);
+  background-size: cover;
+  /* Keep the brothers in frame and trim the night sky. */
+  background-position: center 75%;
+}
+
+/* Dark blue overlay so the white text is readable over the photo. */
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(10, 20, 55, 0.82) 0%,
+    rgba(10, 20, 55, 0.6) 60%,
+    rgba(10, 20, 55, 0.45) 100%
+  );
+}
+
+.hero-inner {
+  position: relative; /* sit above the overlay */
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.5);
+}
+
+/* Clean, spaced-out capitals for the school and chapter status. */
+.hero-school {
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 2.4vw, 1.3rem);
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--white);
+  margin: 0;
+}
+
+.hero .hero-status {
+  font-size: clamp(0.75rem, 1.8vw, 0.85rem);
+  font-weight: 500;
+  letter-spacing: 0.32em;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 8px 0 0;
+}
+
+.hero-divider {
+  width: 56px;
+  margin: 26px auto 22px;
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.hero-motto {
+  font-family: var(--font-display);
+  font-size: clamp(0.85rem, 2vw, 1rem);
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+}
+
+.hero-translation {
+  font-style: italic;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 6px 0 32px;
+}
+
+.btn-outline-light {
+  border: 2px solid var(--white);
+  color: var(--white);
+  text-shadow: none;
+}
+
+.btn-outline-light:hover {
+  background: var(--white);
+  color: var(--blue-dark);
+}
+
+.hero .btn-primary {
+  text-shadow: none;
+}
+
+.hero-status,
+.about-block .about-status {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gray-500);
+  margin: 2px 0 16px;
+}
+
+.about-block .about-status {
+  margin: -4px auto 16px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* ---- Text sections ---- */
+/* Keep paragraphs a readable width, centered. */
+.about-block p {
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+  color: var(--gray-700);
+  font-size: 1.05rem;
+}
+
+.about-block h2 {
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  color: var(--blue-dark);
+}
+
+.about-block .btn {
+  margin-top: 12px;
+}
+
+/* ---- Who We Are ---- */
+.who-heading {
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  color: var(--blue-dark);
+  margin-bottom: 28px;
+}
+
+.who-subheading {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gray-500);
+  margin: 44px 0 16px;
+}
+
+.mv-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.mv-card {
+  padding: 28px;
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, var(--blue-dark), var(--blue));
+  color: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.mv-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.mv-card p {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.55;
+  opacity: 0.95;
+}
+
+.values-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.values-list li {
+  padding: 10px 22px;
+  border: 2px solid var(--blue);
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--blue);
+}
+
+.facts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin: 0;
+}
+
+.fact {
+  padding: 18px 20px;
+  border: 1px solid var(--gray-200);
+  border-top: 4px solid var(--blue);
+  border-radius: var(--radius);
+  background: var(--white);
+}
+
+.fact dt {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.fact dd {
+  margin: 4px 0 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* Bouncing arrow at the bottom of the header hinting there's more below. */
+.scroll-hint {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 2.2rem;
+  line-height: 1;
+  background: none;
+  border: none;
+  padding: 4px 12px;
+  cursor: pointer;
+  animation: bounce 2s infinite;
+}
+
+.scroll-hint:hover {
+  color: var(--white);
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translate(-50%, 0); }
+  50% { transform: translate(-50%, 8px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-hint {
+    animation: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero {
+    padding: 48px 0 56px;
+  }
+}
