@@ -52,13 +52,14 @@ export const aboutChapter = [
 // photo (public/photos/<class>/<lineNumber>.jpg) are filled in automatically.
 // For someone not in the roster, give `name` (and optionally `photo`) instead.
 // `email` is optional and shows as a link on the card.
+// `row` sets the pyramid tier: row 1 is the top, centered rows go down from there.
 // Leave the list empty ([]) to hide the section.
 export const executiveBoard = [
-  { position: 'President', lineNumber: 61 },
-  { position: 'Internal Vice President', lineNumber: 71 },
-  { position: 'External Vice President', lineNumber: 57 },
-  { position: 'Treasurer', lineNumber: 67 },
-  { position: 'Secretary', lineNumber: 63 },
+  { position: 'President', lineNumber: 61, row: 1 },
+  { position: 'Internal Vice President', lineNumber: 71, row: 2 },
+  { position: 'External Vice President', lineNumber: 57, row: 2 },
+  { position: 'Treasurer', lineNumber: 67, row: 3 },
+  { position: 'Secretary', lineNumber: 63, row: 3 },
 ];
 
 // Recruitment page. Update every semester.
