@@ -11,7 +11,7 @@ export const chapter = {
   chapterStatus: 'Associate Chapter', // change if the chapter's status changes (e.g. 'Chapter')
   location: 'Orlando, FL',
   motto: 'ΗΓΕΜΟΝΕΣ ΕΝ ΑΝΘΡΩΠΟΙΣ ΕΙΝΑΙ',
-  mottoTranslation: 'Leaders Among Men',
+  mottoTranslation: 'To Be Leaders Among Men',
   nationalWebsite: 'https://lambdaphiepsilon.org/',
   // Group photo used as the About page header background. To replace it, swap
   // public/group-photo.jpg (resize to ~2000px wide first so the page loads fast).
@@ -52,14 +52,13 @@ export const aboutChapter = [
 // photo (public/photos/<class>/<lineNumber>.jpg) are filled in automatically.
 // For someone not in the roster, give `name` (and optionally `photo`) instead.
 // `email` is optional and shows as a link on the card.
-// `row` sets the pyramid tier: row 1 is the top, centered rows go down from there.
 // Leave the list empty ([]) to hide the section.
 export const executiveBoard = [
-  { position: 'President', lineNumber: 61, row: 1 },
-  { position: 'Internal Vice President', lineNumber: 71, row: 2 },
-  { position: 'External Vice President', lineNumber: 57, row: 2 },
-  { position: 'Treasurer', lineNumber: 67, row: 3 },
-  { position: 'Secretary', lineNumber: 63, row: 3 },
+  { position: 'President', lineNumber: 61 },
+  { position: 'Internal Vice President', lineNumber: 71 },
+  { position: 'External Vice President', lineNumber: 57 },
+  { position: 'Treasurer', lineNumber: 67 },
+  { position: 'Secretary', lineNumber: 63 },
 ];
 
 // Recruitment page. Update every semester.

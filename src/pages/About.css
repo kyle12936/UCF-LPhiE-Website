@@ -276,22 +276,24 @@
 
 /* ---- Executive Board ---- */
 /* Cards reuse the brother card look from BrotherCard.css. */
-/* Pyramid: each row is centered, so fewer cards on top form the peak. */
-.eboard-pyramid {
-  display: flex;
-  flex-direction: column;
+/* All officers on one line on desktop (any number of officers);
+   on smaller screens the cards wrap so they don't get too narrow. */
+.eboard-grid {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
   gap: 16px;
 }
 
-.eboard-row {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 16px;
+@media (max-width: 900px) {
+  .eboard-grid {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  }
 }
 
-.eboard-row .brother-card {
-  width: 240px;
+.eboard-grid .brother-linename {
+  font-size: 1rem;
 }
 
 .eboard-name {

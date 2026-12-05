@@ -4,17 +4,6 @@ import { findBrotherByLineNumber, photoPath } from '../data/rosterUtils.js';
 import { PortraitPhoto } from '../components/BrotherCard.jsx';
 import './About.css';
 
-// Groups the board into pyramid rows by each officer's `row` (missing = last row).
-function eboardRows() {
-  const rows = new Map();
-  for (const officer of executiveBoard) {
-    const row = officer.row ?? Infinity;
-    if (!rows.has(row)) rows.set(row, []);
-    rows.get(row).push(officer);
-  }
-  return [...rows.entries()].sort((a, b) => a[0] - b[0]).map(([, officers]) => officers);
-}
-
 // One officer card. Name and photo come from the roster when `lineNumber` is set;
 // `name` / `photo` in chapter.js override them.
 function OfficerCard({ officer }) {
@@ -163,13 +152,9 @@ export default function About() {
           <div className="container">
             <span className="eyebrow">Leadership</span>
             <h2 className="who-heading">Executive Board</h2>
-            <div className="eboard-pyramid">
-              {eboardRows().map((row, i) => (
-                <div key={i} className="eboard-row">
-                  {row.map((officer) => (
-                    <OfficerCard key={officer.position} officer={officer} />
-                  ))}
-                </div>
+            <div className="eboard-grid">
+              {executiveBoard.map((officer) => (
+                <OfficerCard key={officer.position} officer={officer} />
               ))}
             </div>
           </div>
