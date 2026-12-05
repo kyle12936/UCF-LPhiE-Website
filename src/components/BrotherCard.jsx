@@ -8,7 +8,7 @@ export function PortraitPhoto({ src, alt, initials, children }) {
 
   return (
     <div className="brother-photo">
-      {photoMissing ? (
+      {photoMissing || !src ? (
         <span className="brother-initials">{initials}</span>
       ) : (
         <img src={src} alt={alt} loading="lazy" onError={() => setPhotoMissing(true)} />

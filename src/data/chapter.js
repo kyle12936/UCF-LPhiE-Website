@@ -47,6 +47,21 @@ export const aboutChapter = [
   'Our brothers are leaders on campus and in the Orlando community. We host philanthropy events, cultural programming, and social events, and we support each other academically and professionally long after graduation.',
 ];
 
+// About page: Executive Board. Update every term.
+// `lineNumber` links an officer to his entry in roster.json, so his name and
+// photo (public/photos/<class>/<lineNumber>.jpg) are filled in automatically.
+// For someone not in the roster, give `name` (and optionally `photo`) instead.
+// `email` is optional and shows as a link on the card.
+// Leave the list empty ([]) to hide the section.
+export const executiveBoard = [
+  { position: 'President', lineNumber: 61 },
+  { position: 'Internal Vice President', lineNumber: 71 },
+  { position: 'External Vice President', lineNumber: 57 },
+  { position: 'Treasurer', lineNumber: 67 },
+  { position: 'Secretary', lineNumber: 63 },
+  { position: 'Alumni Advisor', lineNumber: 60 },
+];
+
 // Recruitment page. Update every semester.
 export const recruitment = {
   intro:

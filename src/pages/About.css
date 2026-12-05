@@ -273,3 +273,23 @@
     padding: 48px 0 56px;
   }
 }
+
+/* ---- Executive Board ---- */
+/* Cards reuse the brother card look from BrotherCard.css. */
+.eboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.eboard-name {
+  margin-bottom: 0;
+}
+
+.eboard-email {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: var(--accent);
+  overflow-wrap: anywhere;
+}

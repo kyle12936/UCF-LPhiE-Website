@@ -29,6 +29,16 @@ export function getClassBySlug(slug) {
   return roster.find((c) => classSlug(c.className) === slug);
 }
 
+// Finds a brother by line number (unique across all classes).
+// Returns { brother, className }, or undefined if no one has that number.
+export function findBrotherByLineNumber(lineNumber) {
+  for (const c of roster) {
+    const brother = c.brothers.find((b) => b.lineNumber === lineNumber);
+    if (brother) return { brother, className: c.className };
+  }
+  return undefined;
+}
+
 // Photos live in one folder per class, named by the class's URL slug:
 //   public/photos/kappa/class.jpg  ->  group photo behind the class page header
 //   public/photos/kappa/nme.jpg    ->  the class's New Member Educator

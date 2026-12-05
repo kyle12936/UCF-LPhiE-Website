@@ -1,6 +1,40 @@
 import { Link } from 'react-router-dom';
-import { chapter, aboutNational, aboutChapter, whoWeAre } from '../data/chapter.js';
+import { chapter, aboutNational, aboutChapter, whoWeAre, executiveBoard } from '../data/chapter.js';
+import { findBrotherByLineNumber, photoPath } from '../data/rosterUtils.js';
+import { PortraitPhoto } from '../components/BrotherCard.jsx';
 import './About.css';
+
+// One officer card. Name and photo come from the roster when `lineNumber` is set;
+// `name` / `photo` in chapter.js override them.
+function OfficerCard({ officer }) {
+  const match = officer.lineNumber != null ? findBrotherByLineNumber(officer.lineNumber) : undefined;
+  const name =
+    officer.name || (match ? `${match.brother.firstName} ${match.brother.lastName}` : 'TBD');
+  const photo = officer.photo || (match ? photoPath(match.brother, match.className) : '');
+  const initials = name
+    .split(/\s+/)
+    .map((w) => w[0] ?? '')
+    .join('')
+    .slice(0, 2)
+    .toUpperCase();
+
+  return (
+    <article className="brother-card">
+      <PortraitPhoto src={photo} alt={name} initials={initials}>
+        {match && <span className="brother-number">#{match.brother.lineNumber}</span>}
+      </PortraitPhoto>
+      <div className="brother-info">
+        <h3 className="brother-linename">{officer.position}</h3>
+        <p className="brother-name eboard-name">{name}</p>
+        {officer.email && (
+          <a className="eboard-email" href={`mailto:${officer.email}`}>
+            {officer.email}
+          </a>
+        )}
+      </div>
+    </article>
+  );
+}
 
 export default function About() {
   return (
@@ -111,6 +145,21 @@ export default function About() {
           ))}
         </div>
       </section>
+
+      {/* Executive Board (edit the list in src/data/chapter.js) */}
+      {executiveBoard.length > 0 && (
+        <section className="section">
+          <div className="container">
+            <span className="eyebrow">Leadership</span>
+            <h2 className="who-heading">Executive Board</h2>
+            <div className="eboard-grid">
+              {executiveBoard.map((officer) => (
+                <OfficerCard key={officer.position} officer={officer} />
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
     </div>
   );
 }
