@@ -59,7 +59,6 @@ export const executiveBoard = [
   { position: 'External Vice President', lineNumber: 57 },
   { position: 'Treasurer', lineNumber: 67 },
   { position: 'Secretary', lineNumber: 63 },
-  { position: 'Alumni Advisor', lineNumber: 60 },
 ];
 
 // Recruitment page. Update every semester.
